@@ -4,7 +4,7 @@ configuration:
   pageTitleSuffix: " · 鸿影"
   enableSPA: true
   enablePopovers: true
-  prefetch: viewport
+  prefetch: hover
   analytics:
     provider: plausible
   locale: zh-CN
@@ -110,6 +110,7 @@ plugins:
     options:
       theme: typewriter
       mode: both
+      themeFonts: false
   - source: "@quartz-community/explicit-publish"
     enabled: false
   - source: "@quartz-community/unlisted-pages"
