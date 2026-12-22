@@ -1,3 +1,3 @@
 [submodule "content"]
 	path = content
-	url = https://github.com/honlnk/honlnk-blog.git
+	url = git@github.com:honlnk/honlnk-blog.git
